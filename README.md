@@ -1,4 +1,4 @@
-# Hi, I'm Nitzan Wainshtein 👋
+# Hi, I'm Nitzan Weinstein 👋
 
 **Computer Science Student | Full-Stack & Cloud Developer | Computer Vision**
 
